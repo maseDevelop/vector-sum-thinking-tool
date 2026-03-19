@@ -2,6 +2,10 @@
 
 An MCP server that exposes two tools for vector-sum decision analysis.
 
+## How it helps you decide
+
+Most decision frameworks collapse everything into a single number, losing the tension between competing forces. Vector-sum thinking keeps each force as a direction and magnitude, so you can see *where* the push-and-pull actually lives — not just the net score. The resultant shows how resolved the situation is: a low magnitude means forces nearly cancel, signaling genuine ambiguity rather than a clear answer. The EV axis gives you the simplified expected-value read, but the 2D diagram tells you when to trust it and when it misleads.
+
 ## Tools
 
 ### `vector_sum_thinking`
